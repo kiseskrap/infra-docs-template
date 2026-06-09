@@ -4,6 +4,9 @@ All notable changes to this project will be documented in this file. The format 
 
 ## [Unreleased]
 
+### Added
+- `docs/00-overview.md` and `docs/01-service-architecture.md` filled in with the fictional *AcmeShop platform* worked example. Four domains (`orders`, `payments`, `catalog`, `shipping`), eleven services across ECS + Lambda + Aurora + DynamoDB + OpenSearch, with a Mermaid service map, per-service detail entries, and the inter-service contract table. The remaining five sections (02 – 07) keep their blank-template state for the next iteration.
+
 ## [0.1.0]
 
 ### Added

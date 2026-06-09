@@ -6,8 +6,8 @@ Each unchecked item is a future commit. Sequence is "structure first, then a wor
 
 Fill in the seven sections using a fictional e-commerce platform — domains `orders`, `payments`, `catalog`, `shipping` — so adopters can see the framework in action before applying it to their own platform.
 
-- [ ] `docs/00-overview.md` — AcmeShop platform overview (domains, ownership, stage of life)
-- [ ] `docs/01-service-architecture.md` — service map (orders / payments / catalog / shipping), inter-service contracts, Aurora and Lambda usage
+- [x] `docs/00-overview.md` — AcmeShop platform overview (domains, ownership, stage of life)
+- [x] `docs/01-service-architecture.md` — service map (orders / payments / catalog / shipping), inter-service contracts, Aurora and Lambda usage
 - [ ] `docs/02-ecs.md` — cluster layout, task sizing conventions, autoscaling triggers
 - [ ] `docs/03-queue-event.md` — async paths (SQS for order events, EventBridge for shipping notifications)
 - [ ] `docs/04-deployment.md` — env sharding (dev / stage / prod), CodeDeploy blue/green for prod
