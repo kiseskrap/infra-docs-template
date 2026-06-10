@@ -34,10 +34,10 @@ flowchart LR
   OS --> PS
   OS --> CS
   PW --> PS
-  OS -. order.placed .-> SW
-  SC -. tracking.update .-> SS
+  OS -.->|order.placed| SW
+  SC -.->|tracking.update| SS
   CI --> CR
-  PS -. payment.captured .-> Warehouse[data warehouse]
+  PS -.->|payment.captured| Warehouse[data warehouse]
 ```
 
 The async edges (dotted) all flow through the queue/event topology in `03-queue-event.md` — this diagram intentionally omits queue names so the service relationships stay readable.
